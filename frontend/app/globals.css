@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{box-sizing:border-box} body{margin:0;background:#07111f;color:#e8f0fa;font-family:Inter,system-ui,sans-serif}
+.gridbg{background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:32px 32px}
+.panel{background:linear-gradient(145deg,#101f31,#0a1726);border:1px solid #1b3047;box-shadow:0 16px 50px #0002}
+.muted{color:#91a5ba}
